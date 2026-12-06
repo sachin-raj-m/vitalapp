@@ -11,8 +11,8 @@
   },
   "dependencies": {
     "@react-google-maps/api": "^2.20.7",
-    "@sentry/nextjs": "^11.6.0",
-    "@serwist/next": "^9.2.3",
+    "@sentry/nextjs": "^11.21.0",
+    "@serwist/next": "^9.6.0",
     "@serwist/precaching": "^9.2.3",
     "@serwist/sw": "^9.2.3",
     "@supabase/auth-ui-react": "^0.4.7",
